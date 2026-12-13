@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/local_transcription/index.html"
+    },
+    {
+      "source": "/capture-worklet.js",
+      "destination": "/local_transcription/capture-worklet.js"
+    }
+  ]
+}

@@ -121,6 +121,15 @@ Wait for the models to load; ASR may become ready before the emotion worker.
 Press **Ctrl+C** in the terminal to stop. Kaggle and a Hugging Face token are not
 needed at runtime once the models have been downloaded.
 
+### Static preview on Vercel
+
+The Vercel configuration serves the journal page and its audio worklet as a
+static preview. It does **not** run the FastAPI/WebSocket server or either speech
+model, so live recording, transcription, and emotion estimates are unavailable
+on that deployment. Keep the Vercel project root at the repository root, use the
+**Other** framework preset, and leave the build command and output directory
+empty when importing the GitHub repository.
+
 ### Optional phone testing
 
 Run `ngrok http 8765` in another terminal and open its **HTTPS** URL on the phone.
