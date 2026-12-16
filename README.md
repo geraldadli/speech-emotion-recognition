@@ -159,7 +159,7 @@ $rng.GetBytes($bytes)
 $env:APP_ACCESS_TOKEN = [Convert]::ToBase64String($bytes)
 $rng.Dispose()
 Write-Output $env:APP_ACCESS_TOKEN
-$env:APP_ALLOWED_ORIGINS = 'https://speech-emotion-recognition-murex.vercel.app/'
+$env:APP_ALLOWED_ORIGINS = 'https://speech-emotion-recognition-murex.vercel.app'
 & '.\Start transcription.cmd'
 ```
 
